@@ -1,6 +1,6 @@
 {
   "name": "log4cplus",
-  "version": "2.1.2.0",
+  "version": "2.2.1.0",
   "schemaVersion": 2,
   "kind": "DynamicLib",
   "description": "Port of Log4j to C++",
@@ -8,7 +8,10 @@
   "options": {
     "shared": {
       "default": true,
-      "allowed": [true, false],
+      "allowed": [
+        true,
+        false
+      ],
       "description": "Build as shared library; set false for static"
     }
   },
